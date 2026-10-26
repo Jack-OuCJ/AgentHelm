@@ -71,6 +71,7 @@ bin/codex-session-evidence --session EXECUTOR_ID --kind executor \
 ## 5. CCD 创建 Lead、模型与原生 Executor
 
 - Dispatcher 的模型由用户在 CCD 中用 `/model` 手动选择，不读 roles.toml。
+- 新建 CCD Lead 时，`start_session.title` 使用 `Lead——<任务编号>｜<简短主题>`，例如 `Lead——012｜App 执行流程验收`。编号取 `request.task` 目录名的数字前缀并保留前导零，不自行编号。创建后用 `get_session` 核对标题；遗漏时修正本次新建会话的标题，再继续派发。既有会话不批量改名。
 - 创建 Lead 按以下顺序完成，不发送独立握手轮：
   1. `start_session`（initiation=user_asked、context=fresh、cwd=request.task、use_worktree=false）发占位轮：只回复一行，不调用工具。start_session 的 model 参数或 preset 不作为最终设置证据。
   2. 对真实 session 调用 `set_session_model` 与 `set_session_effort`，设为 request.effective_request，再用 `get_session` 读回。会话不能改自己的模型。
