@@ -12,7 +12,7 @@ A local-first workspace that lets one dispatcher session hand research tasks to 
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
 </p>
 
-维护者：欧聪杰（[Jack-OuCJ](https://github.com/Jack-OuCJ)）
+维护者：[Jack Ou](https://github.com/Jack-OuCJ)
 
 项目仓库：[Jack-OuCJ/AgentHelm](https://github.com/Jack-OuCJ/AgentHelm)
 
@@ -302,4 +302,4 @@ AgentHelm 是一个本地优先的研究工作区：一个调度台会话把任�
 
 基于 [blankhoney/agentlord](https://github.com/blankhoney/agentlord) 的 `main` 分支快照 `8c96addde0a35230bed7ff9db45affd1c31bf051` 创建。AgentHelm 使用独立的 Git 提交历史。
 
-AgentHelm 由欧聪杰（Jack-OuCJ）维护，采用 [MIT License](LICENSE)。所包含的上游代码的原始版权与完整许可见 [NOTICE](NOTICE)。
+AgentHelm 由 Jack Ou 维护，采用 [MIT License](LICENSE)。所包含的上游代码的原始版权与完整许可见 [NOTICE](NOTICE)。
